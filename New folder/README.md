@@ -2,7 +2,7 @@
 
 A case study in cleaning, analysing and visualising 541,909 retail transactions to advise a retailer on its move into eCommerce. Built with Python (Google Colab) and Power BI.
 
-![Dashboard overview](dashboard/overview.png)
+![Dashboard overview](dashboard/Overview.png)
 
 ## Scenario
 
